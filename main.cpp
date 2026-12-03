@@ -29,18 +29,32 @@ void shift_left() {
     (void)shifted;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
 extern "C" int vivid_delta();
-extern "C" void swift_boulder();
-extern "C" void ivory_vale();
-extern "C" void misty_meadow();
+extern "C" void lucid_delta();
+extern "C" void serene_orbit();
 
 int main() {
     count_spaces();
     integer_power();
     sum_squares();
     shift_left();
-    swift_boulder();
-    ivory_vale();
-    misty_meadow();
+    integer_sqrt();
+    geometric_sum();
+    lucid_delta();
+    serene_orbit();
     return vivid_delta();
 }
