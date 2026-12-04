@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 void integer_power() {
     int base = 2, exp = 8;
     int power = 1;
@@ -36,25 +27,16 @@ void integer_sqrt() {
     (void)root;
 }
 
-void geometric_sum() {
-    int acc = 0;
-    int term = 1;
-    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
-    (void)acc;
-}
-
 extern "C" int vivid_delta();
-extern "C" void lucid_delta();
-extern "C" void serene_orbit();
+extern "C" void placid_ember();
+extern "C" void swift_fjord();
 
 int main() {
-    count_spaces();
     integer_power();
     sum_squares();
     shift_left();
     integer_sqrt();
-    geometric_sum();
-    lucid_delta();
-    serene_orbit();
+    placid_ember();
+    swift_fjord();
     return vivid_delta();
 }
